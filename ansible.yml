@@ -1,0 +1,13 @@
+---
+- name: install nginx 
+  hosts: all
+  tasks:
+    - name: Install
+      yum:
+        name: nginx
+        state: present
+        
+    - name: Copy HTML file
+        copy:
+          src: /html.idex
+          dest: /var/www/html/         
